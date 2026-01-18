@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://duelpcqrm5hjo"
-path="res://.godot/imported/grass.png-ba8a809b84ce031596cc5c45e21ad8c4.ctex"
+uid="uid://c80k7qxkoieuy"
+path="res://.godot/imported/Water_Tile.png-d7cef2342f947e4f829af3a7d6c72d35.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/assets/Terrain/grass.png"
-dest_files=["res://.godot/imported/grass.png-ba8a809b84ce031596cc5c45e21ad8c4.ctex"]
+source_file="res://images/assets/Tiles/Water_Tile.png"
+dest_files=["res://.godot/imported/Water_Tile.png-d7cef2342f947e4f829af3a7d6c72d35.ctex"]
 
 [params]
 

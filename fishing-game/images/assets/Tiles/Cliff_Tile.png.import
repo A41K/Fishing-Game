@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://by4x840s4nl25"
-path="res://.godot/imported/water.png-7b5bc6f046aed3813a13156a7db33c75.ctex"
+uid="uid://dyrwryk485ly3"
+path="res://.godot/imported/Cliff_Tile.png-8be61709fabebbe4f654d2d8af952033.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/assets/Terrain/water.png"
-dest_files=["res://.godot/imported/water.png-7b5bc6f046aed3813a13156a7db33c75.ctex"]
+source_file="res://images/assets/Tiles/Cliff_Tile.png"
+dest_files=["res://.godot/imported/Cliff_Tile.png-8be61709fabebbe4f654d2d8af952033.ctex"]
 
 [params]
 

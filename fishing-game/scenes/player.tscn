@@ -1,4 +1,4 @@
-[gd_scene load_steps=40 format=3 uid="uid://qa3f1bcvhocq"]
+[gd_scene load_steps=41 format=3 uid="uid://qa3f1bcvhocq"]
 
 [ext_resource type="Texture2D" uid="uid://tleu41vm1g5c" path="res://images/assets/Player/Player.png" id="1_3vyb7"]
 [ext_resource type="Script" uid="uid://c5iij2fbkrxos" path="res://scripts/player.gd" id="1_g2els"]
@@ -288,6 +288,9 @@ animations = [{
 "speed": 7.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g2els"]
+size = Vector2(11, 12)
+
 [node name="Player" type="CharacterBody2D"]
 scale = Vector2(4, 4)
 script = ExtResource("1_g2els")
@@ -297,3 +300,14 @@ texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_t4otl")
 animation = &"run_down"
 frame_progress = 0.50646174
+
+[node name="Camera2D" type="Camera2D" parent="."]
+limit_left = 0
+limit_top = 0
+limit_right = 1984
+limit_bottom = 1344
+position_smoothing_speed = 2.0
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(-2, 1.25)
+shape = SubResource("RectangleShape2D_g2els")

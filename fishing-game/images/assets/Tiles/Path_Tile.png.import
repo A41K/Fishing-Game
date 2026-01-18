@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bn05js764f1od"
-path="res://.godot/imported/water-small.png-49d0c4b6062779d04df1c3e632adbda0.ctex"
+uid="uid://bo23ag2dk5567"
+path="res://.godot/imported/Path_Tile.png-edea11b019abc1b9c025f2e8dd435445.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/assets/Terrain/water-small.png"
-dest_files=["res://.godot/imported/water-small.png-49d0c4b6062779d04df1c3e632adbda0.ctex"]
+source_file="res://images/assets/Tiles/Path_Tile.png"
+dest_files=["res://.godot/imported/Path_Tile.png-edea11b019abc1b9c025f2e8dd435445.ctex"]
 
 [params]
 
